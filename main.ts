@@ -1,4 +1,4 @@
-// NEON VOID — entry hand-in program for make.fun's "Make the best arcade game".
+// VOIDSTORM — entry hand-in program for make.fun's "Make the best arcade game".
 //
 // The game itself is the static site in game/ (plain HTML + ES modules, no build
 // step, no network). This program is only the courier: it copies game/ and

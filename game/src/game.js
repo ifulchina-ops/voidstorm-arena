@@ -1,4 +1,4 @@
-// NEON VOID — a twin-stick arena survival shooter.
+// VOIDSTORM — a twin-stick arena survival shooter.
 //
 // You are the last ship in a neon arena. Void drones pour in from the edges in
 // waves; shoot them, dash through the gaps, grab power-ups and chain kills to
@@ -106,7 +106,7 @@ function announce(msg) { if (statusEl) statusEl.textContent = msg; }
 let state = 'title'; // title | playing | paused | over
 let score = 0, lives = 3, wave = 0, kills = 0;
 let combo = 0, comboTimer = 0;
-let best = Number(localStorage.getItem('neonvoid-best') || 0);
+let best = Number(localStorage.getItem('voidstorm-best') || 0);
 let shake = 0, flash = 0, banner = null, bannerTimer = 0;
 let spawnQueue = [], spawnTimer = 0, waveActive = false;
 let boss = null;
@@ -160,7 +160,7 @@ function gameOver() {
   banner = null; bannerTimer = 0;
   stopMusic();
   sfx.gameOver();
-  if (score > best) { best = score; localStorage.setItem('neonvoid-best', String(best)); }
+  if (score > best) { best = score; localStorage.setItem('voidstorm-best', String(best)); }
   announce(`Game over. Final score ${score}.`);
 }
 function nextWave() {
@@ -766,7 +766,7 @@ function drawTitle() {
   neon('#4dd8ff', 26);
   ctx.fillStyle = '#eaf9ff';
   ctx.font = '900 84px system-ui, sans-serif';
-  ctx.fillText('NEON VOID', W / 2, H * 0.3);
+  ctx.fillText('VOIDSTORM', W / 2, H * 0.3);
   neon('#ff4d6d', 18);
   ctx.fillStyle = '#ffd7e0';
   ctx.font = 'bold 20px system-ui, sans-serif';
@@ -947,5 +947,5 @@ function frame(now) {
   requestAnimationFrame(frame);
 }
 stageShot();
-announce('NEON VOID loaded. Press Enter to start.');
+announce('VOIDSTORM loaded. Press Enter to start.');
 requestAnimationFrame(frame);

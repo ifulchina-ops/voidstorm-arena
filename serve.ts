@@ -1,4 +1,4 @@
-// Local play server for NEON VOID: `node serve.ts` serves game/ on
+// Local play server for VOIDSTORM: `node serve.ts` serves game/ on
 // http://localhost:8080 (pass --port <n> to change it). Node standard library
 // only; it refuses paths outside game/ and sends the MIME types a browser
 // game needs. Development convenience only — the entry itself is static files.
@@ -57,5 +57,5 @@ createServer((req, res) => {
   });
   createReadStream(file).pipe(res);
 }).listen(port, '127.0.0.1', () => {
-  console.log(`NEON VOID is on http://localhost:${port}`);
+  console.log(`VOIDSTORM is on http://localhost:${port}`);
 });

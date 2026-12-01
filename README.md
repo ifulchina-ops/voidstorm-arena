@@ -1,10 +1,10 @@
-# neon-void
+# voidstorm-arena
 
 [![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/ifulchina-ops/neon-void/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/ifulchina-ops/neon-void/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/ifulchina-ops/voidstorm-arena/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/ifulchina-ops/voidstorm-arena/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
-NEON VOID is a twin-stick arena survival shooter: you are the last ship in a neon arena, and waves of void drones pour in from the edges. Shoot them, dash through the gaps, chain kills to raise your combo multiplier, and grab TRIPLE, RAPID, SHIELD, NOVA and 1UP drops. Every fifth wave the Void Dreadnought arrives — a boss with radial bullet bursts, aimed volleys and minion spawns. The HUD keeps the score at the top, your remaining ships in the corner, and the wave number opposite; when the last ship falls, the game-over screen shows your final score, wave reached and best score.
+VOIDSTORM is a twin-stick arena survival shooter: you are the last ship in a neon arena, and waves of void drones pour in from the edges. Shoot them, dash through the gaps, chain kills to raise your combo multiplier, and grab TRIPLE, RAPID, SHIELD, NOVA and 1UP drops. Every fifth wave the Void Dreadnought arrives — a boss with radial bullet bursts, aimed volleys and minion spawns. The HUD keeps the score at the top, your remaining ships in the corner, and the wave number opposite; when the last ship falls, the game-over screen shows your final score, wave reached and best score.
 
 Everything is drawn with canvas paths and every sound effect and the music loop are synthesized with the WebAudio API, so the game is plain static files with no build step, no assets and no network requests. The simulation uses a seeded RNG (`?seed=42` replays the same spawn pattern).
 

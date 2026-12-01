@@ -1,4 +1,4 @@
-// NEON VOID sound: every effect and the music loop are synthesized with the
+// VOIDSTORM sound: every effect and the music loop are synthesized with the
 // WebAudio API at runtime. No audio files, no network, nothing to load.
 // The context is created lazily on the first user gesture (browser policy),
 // and M toggles mute. All functions are safe to call before init().
