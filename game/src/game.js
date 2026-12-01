@@ -890,7 +890,7 @@ function stageShot() {
     spawnEnemy('weaver', W * 0.82, H * 0.58);
     spawnEnemy('splitter', W * 0.7, H * 0.78);
     spawnEnemy('shooter', W * 0.3, H * 0.8);
-    player.x = W / 2; player.y = H * 0.66; player.angle = -Math.PI / 2;
+    player.x = W / 2; player.y = H * 0.76; player.angle = -Math.PI / 2;
     return;
   }
   startGame();
